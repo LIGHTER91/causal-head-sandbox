@@ -1,0 +1,17 @@
+clean_subject,corrupt_subject,clean_answer,corrupt_answer,clean_answer_id,corrupt_answer_id,clean_prompt,corrupt_prompt
+Portugal,Norway, Lisbon, Oslo,41898,39636,The capital of Portugal is,The capital of Norway is
+Poland,Cuba, Warsaw, Havana,32955,40274,The capital of Poland is,The capital of Cuba is
+Japan,Greece, Tokyo, Athens,11790,21891,The capital of Japan is,The capital of Greece is
+Chile,Japan, Santiago, Tokyo,34802,11790,The capital of Chile is,The capital of Japan is
+Japan,Italy, Tokyo, Rome,11790,10598,The capital of Japan is,The capital of Italy is
+Cuba,Greece, Havana, Athens,40274,21891,The capital of Cuba is,The capital of Greece is
+Japan,Peru, Tokyo, Lima,11790,41578,The capital of Japan is,The capital of Peru is
+Portugal,Russia, Lisbon, Moscow,41898,9070,The capital of Portugal is,The capital of Russia is
+Japan,Cuba, Tokyo, Havana,11790,40274,The capital of Japan is,The capital of Cuba is
+Chile,Germany, Santiago, Berlin,34802,11307,The capital of Chile is,The capital of Germany is
+Japan,Chile, Tokyo, Santiago,11790,34802,The capital of Japan is,The capital of Chile is
+Greece,Portugal, Athens, Lisbon,21891,41898,The capital of Greece is,The capital of Portugal is
+Greece,Germany, Athens, Berlin,21891,11307,The capital of Greece is,The capital of Germany is
+Poland,Italy, Warsaw, Rome,32955,10598,The capital of Poland is,The capital of Italy is
+Portugal,Germany, Lisbon, Berlin,41898,11307,The capital of Portugal is,The capital of Germany is
+Peru,Greece, Lima, Athens,41578,21891,The capital of Peru is,The capital of Greece is

@@ -1,0 +1,9 @@
+{
+  "model_name": "gpt2-small",
+  "prepend_bos": false,
+  "max_subjects": 14,
+  "max_pairs": 16,
+  "seed": 42,
+  "output_dir": "outputs/run_01",
+  "device": "cpu"
+}

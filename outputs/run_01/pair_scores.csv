@@ -1,0 +1,17 @@
+clean_subject,corrupt_subject,clean_answer,corrupt_answer,clean_answer_id,corrupt_answer_id,clean_prompt,corrupt_prompt,pair_index,clean_score,corrupt_score
+Portugal,Norway, Lisbon, Oslo,41898,39636,The capital of Portugal is,The capital of Norway is,1,8.120525360107422,-5.334782123565674
+Poland,Cuba, Warsaw, Havana,32955,40274,The capital of Poland is,The capital of Cuba is,2,10.316736221313477,-6.837028503417969
+Japan,Greece, Tokyo, Athens,11790,21891,The capital of Japan is,The capital of Greece is,3,5.824841499328613,-8.708866119384766
+Chile,Japan, Santiago, Tokyo,34802,11790,The capital of Chile is,The capital of Japan is,4,5.863453388214111,-8.834789276123047
+Japan,Italy, Tokyo, Rome,11790,10598,The capital of Japan is,The capital of Italy is,5,5.568168640136719,-7.282248020172119
+Cuba,Greece, Havana, Athens,40274,21891,The capital of Cuba is,The capital of Greece is,6,5.112157344818115,-13.884432792663574
+Japan,Peru, Tokyo, Lima,11790,41578,The capital of Japan is,The capital of Peru is,7,8.728116035461426,-3.835054397583008
+Portugal,Russia, Lisbon, Moscow,41898,9070,The capital of Portugal is,The capital of Russia is,8,6.6963677406311035,-8.762842178344727
+Japan,Cuba, Tokyo, Havana,11790,40274,The capital of Japan is,The capital of Cuba is,9,10.440951347351074,-4.515747547149658
+Chile,Germany, Santiago, Berlin,34802,11307,The capital of Chile is,The capital of Germany is,10,5.685172080993652,-8.229757308959961
+Japan,Chile, Tokyo, Santiago,11790,34802,The capital of Japan is,The capital of Chile is,11,8.834789276123047,-5.863453388214111
+Greece,Portugal, Athens, Lisbon,21891,41898,The capital of Greece is,The capital of Portugal is,12,8.976175308227539,-2.689208984375
+Greece,Germany, Athens, Berlin,21891,11307,The capital of Greece is,The capital of Germany is,13,5.699068069458008,-2.502836227416992
+Poland,Italy, Warsaw, Rome,32955,10598,The capital of Poland is,The capital of Italy is,14,4.74190616607666,-5.960000991821289
+Portugal,Germany, Lisbon, Berlin,41898,11307,The capital of Portugal is,The capital of Germany is,15,4.885002136230469,-6.416996955871582
+Peru,Greece, Lima, Athens,41578,21891,The capital of Peru is,The capital of Greece is,16,3.059631824493408,-11.651168823242188
